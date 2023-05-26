@@ -1,3 +1,3 @@
 # External Resources
 
-* [Webform Module Video by Team Triplo](https://youtu.be/jETxlPJd8n8)
+* Video - [Webform Module](https://youtu.be/jETxlPJd8n8) by Team Triplo
